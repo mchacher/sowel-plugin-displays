@@ -2,7 +2,7 @@
   "id": "displays",
   "type": "integration",
   "name": "Sowel Displays",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "MQTT supervision for Sowel-supervised displays (energy display, e-paper, ...)",
   "icon": "Monitor",
   "repo": "mchacher/sowel-plugin-displays",
@@ -44,5 +44,15 @@
       "defaultValue": "sowel-display"
     }
   ],
-  "apiVersion": 2
+  "apiVersion": 2,
+  "requires": [
+    {
+      "capability": "mqtt-broker",
+      "settings": {
+        "url": "mqtt_url",
+        "username": "mqtt_username",
+        "password": "mqtt_password"
+      }
+    }
+  ]
 }
