@@ -118,7 +118,7 @@ describe("DisplaysEngine — order schema sync", () => {
     const keys = discovered.orders.map((o) => o.key).sort();
     expect(keys).toEqual(["brightness", "language", "wake"]);
     const wakeOrder = discovered.orders.find((o) => o.key === "wake");
-    expect(wakeOrder?.category).toBe("display_wake");
+    expect(wakeOrder?.category).toBe("wake");
   });
 
   it("repeated identical payloads do NOT trigger spurious re-upserts", () => {

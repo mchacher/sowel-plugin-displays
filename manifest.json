@@ -7,7 +7,7 @@
   "icon": "Monitor",
   "repo": "mchacher/sowel-plugin-displays",
   "author": "mchacher",
-  "sowelVersion": ">=1.19.0",
+  "sowelVersion": ">=1.110.0",
   "settings": [
     {
       "key": "mqtt_url",
