@@ -180,7 +180,7 @@ export class DisplaysEngine {
         // Subsequent payload — declare any newly-seen data / orders so
         // a display that starts reporting `language` later in life
         // (or upgrades its firmware to advertise a new capability like
-        // `display_wake`) still gets the matching Sowel order.
+        // `wake`) still gets the matching Sowel order.
         this.maybeDeclareNewOrders(sourceDeviceId, parsed.data, parsed.orders);
       }
 

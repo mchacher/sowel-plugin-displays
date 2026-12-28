@@ -161,7 +161,7 @@ export function parseState(payload: string | Buffer): ParsedState | null {
     orders.push({
       key: "wake",
       type: "boolean",
-      category: "display_wake",
+      category: "wake",
     });
   }
 
